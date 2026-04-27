@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=240, height=320, user-scalable=no, initial-scale=1.0">
+    <title>Drawing App</title>
+  <script type="module" crossorigin src="/drawingApp/assets/main-DG8mtkrP.js"></script>
+  <link rel="stylesheet" crossorigin href="/drawingApp/assets/main-BRkj6Yx4.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Camera button (top left) -->
+        <div id="camera-btn" class="camera-button">📷</div>
+        
+        <!-- Sound picker (top right) -->
+        <div id="sound-picker" class="sound-picker">
+            <div id="current-sound" class="current-sound">🐱</div>
+            <div id="sound-palette" class="sound-palette hidden">
+                <div class="sound-option" data-sound="cat">🐱</div>
+                <div class="sound-option" data-sound="dog">🐶</div>
+                <div class="sound-option" data-sound="cow">🐄</div>
+                <div class="sound-option" data-sound="chicken">🐔</div>
+                <div class="sound-option" data-sound="pig">🐷</div>
+                <div class="sound-option" data-sound="donkey">🫏</div>
+                <div class="sound-option" data-sound="horse">🐴</div>
+                <div class="sound-option" data-sound="monkey">🐵</div>
+                <div class="sound-option" data-sound="pencil">✏️</div>
+                <div class="sound-option" data-sound="mute">🔇</div>
+            </div>
+        </div>
+        
+        <!-- Main drawing canvas -->
+        <canvas id="drawing-canvas"></canvas>
+        
+        <!-- Background image canvas (for camera photos) -->
+        <canvas id="background-canvas"></canvas>
+        
+        <!-- Color picker (bottom left) -->
+        <div id="color-picker" class="color-picker">
+            <div id="current-color" class="current-color"></div>
+            <div id="color-palette" class="color-palette hidden">
+                <div class="color-option" data-color="#FF0000" style="background-color: #FF0000;"></div>
+                <div class="color-option" data-color="#00FF00" style="background-color: #00FF00;"></div>
+                <div class="color-option" data-color="#0000FF" style="background-color: #0000FF;"></div>
+                <div class="color-option" data-color="#FFFF00" style="background-color: #FFFF00;"></div>
+                <div class="color-option" data-color="#FF00FF" style="background-color: #FF00FF;"></div>
+                <div class="color-option" data-color="#00FFFF" style="background-color: #00FFFF;"></div>
+                <div class="color-option" data-color="#FFA500" style="background-color: #FFA500;"></div>
+                <div class="color-option" data-color="#800080" style="background-color: #800080;"></div>
+                <div class="color-option" data-color="#FFC0CB" style="background-color: #FFC0CB;"></div>
+                <div class="color-option" data-color="#000000" style="background-color: #000000; border: 2px solid #fff;"></div>
+            </div>
+        </div>
+        
+        <!-- Eraser tool (bottom right) -->
+        <div id="eraser-btn" class="eraser-button">🧽</div>
+        
+        <!-- Achievement animation overlay -->
+        <div id="achievement" class="achievement hidden">
+            <div class="achievement-text">🎉 Great Job! 🎉</div>
+        </div>
+    </div>
+</body>
+</html>
